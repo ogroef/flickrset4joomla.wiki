@@ -1,4 +1,5 @@
 ### Joomla 3.x ###
 
 1. Download the latest version [here](https://github.com/ogroef/flickrset4joomla/tree/master/flickrset4joomla/releases/REL01 "https://github.com") of FlickrSet4Joomla from github
-* You install the plugin(s) trought the Extension Manager on the backend of your Joomla env
+* The download page has each plugin as a standalone zip file, this page has also a complete package zip file where all of te plugins can be installed in one go. 
+* You install the plugin(s) trought the Extension Manager on the backend of your Joomla env 
