@@ -2,7 +2,7 @@
 
 1. Download the latest version [here](https://github.com/ogroef/flickrset4joomla/tree/master/flickrset4joomla/releases/REL01 "https://github.com") of FlickrSet4Joomla from github
 * The download page has each plugin as a standalone zip file, this page has also a complete package zip file where all of te plugins can be installed in one go
-* You install the plugin(s) trought the Extension Manager on the backend of your Joomla env
+* You install the plugin(s) trought the Joomla backend: `Main menu `-> `Extension Manager` -> `Install` -> `Upload Package File`
 * After installation you need to enable each plugin and your flickr-id needs to be provide to the plugin parameter
 * From the Plugin manager you filter the `Flickr Set`-plugins.
 * Within the `Content - Flickr Set`-plugin you need to provide the `Flickr ID`-option.
