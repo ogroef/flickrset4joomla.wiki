@@ -1,6 +1,6 @@
 Getting Started
 ===============
-- [[Prereqs]]
+- [[Pre requisitions]]
 - [[Installation]]
 - [[Configuration]]
 - [[FAQ]]
