@@ -47,7 +47,7 @@ You need to copy these ini files to the language folder you want to translate, f
 - [ ] **pt-PT**.pkg_flickrset.sys.ini
 
 
-2) When all the files have been copied you can replace the english strings (NOT de codes)
+2) When all the files have been copied you can replace the English strings (NOT de codes) towards language specific values
 fe: 
 
 > PLG_FLICKERSET_FIELD_FLICKRSET_FLICKRID_LBL="Default Flickr Id" becomes PLG_FLICKERSET_FIELD_FLICKRSET_FLICKRID_LBL="Domyślny identyfikator Flickr"
