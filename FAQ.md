@@ -1,3 +1,3 @@
 ### FAQ ###
 
-## How to add new translations.
+[[How to add new translations]]
