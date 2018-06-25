@@ -1,6 +1,6 @@
 ## How to add new translations.
 
-This is an example when translation needs to be done for **_Portuguese (Portugal)_**.  See below remark in order to find your specific language.
+This is an example when translation needs to be added for **_Portuguese (Portugal)_**.  See below remark in order to find your specific language.
 
 You need to create new language specific translation files on the joomla folder structure.
 
