@@ -18,7 +18,7 @@ You need to copy these ini files to the language folder you want to translate, f
 - [ ] **pt-PT**.plg_editors-xtd_add_flickrset_btn.ini
 - [ ] **pt-PT**.plg_editors-xtd_add_flickrset_btn.sys.ini
 
-1b) Under your "JOOMLA_ROOT/administrator/components/com_flickrset4joomla/language/**en-GB**" you will the following files:
+1b) Under your "_JOOMLA_ROOT/administrator/components/com_flickrset4joomla/language/**en-GB**_" you will the following files:
 
 - [ ] **en-GB**.com_flickrset4joomla.ini
 - [ ] **en-GB**.com_flickrset4joomla.sys.ini
@@ -28,7 +28,7 @@ You need to copy these ini files to the language folder you want to translate, f
 - [ ] **pt-PT**.com_flickrset4joomla.ini
 - [ ] **pt-PT**.com_flickrset4joomla.sys.ini
 
-1c) Under your "JOOMLA_ROOT/components/com_flickrset4joomla/language/**en-GB**" you will find the following files:
+1c) Under your "_JOOMLA_ROOT/components/com_flickrset4joomla/language/**en-GB**_" you will find the following files:
 
 - [ ] **en-GB**.com_flickrset4joomla.ini
 - [ ] **en-GB**.com_flickrset4joomla.sys.ini
@@ -38,7 +38,7 @@ You need to copy these ini files to the language folder you want to translate, f
 - [ ] **pt-PT**.com_flickrset4joomla.ini
 - [ ] **pt-PT**.com_flickrset4joomla.sys.ini
 
-1d) Under your "JOOMLA_ROOT/language/**en-GB**" you will find the following files:
+1d) Under your "_JOOMLA_ROOT/language/**en-GB**_" you will find the following files:
 
 - [ ] **en-GB**.pkg_flickrset.sys.ini
 
