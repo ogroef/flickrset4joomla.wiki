@@ -11,7 +11,7 @@ You need to create new language specific translation files on the joomla folder 
 - [ ] **en-GB**.plg_editors-xtd_add_flickrset_btn.ini
 - [ ] **en-GB**.plg_editors-xtd_add_flickrset_btn.sys.ini
 
-You need to copy these ini files to the language folder you want to translate, fe: Portuguese (Portugal): JOOMLA_ROOT/administrator/language/**pt-PT**
+You need to copy/rename these ini files to the language folder you want to translate, fe: Portuguese (Portugal): JOOMLA_ROOT/administrator/language/**pt-PT**
 
 - [ ] **pt-PT**.plg_content_flickrset.ini
 - [ ] **pt-PT**.plg_content_flickrset.sys.ini
@@ -23,7 +23,7 @@ You need to copy these ini files to the language folder you want to translate, f
 - [ ] **en-GB**.com_flickrset4joomla.ini
 - [ ] **en-GB**.com_flickrset4joomla.sys.ini
 
-You need to copy these ini files to the language folder you want to translate, fe: Portuguese (Portugal): JOOMLA_ROOT/administrator/components/com_flickrset4joomla/language/**pt-PT**
+You need to copy/rename these ini files to the language folder you want to translate, fe: Portuguese (Portugal): JOOMLA_ROOT/administrator/components/com_flickrset4joomla/language/**pt-PT**
 
 - [ ] **pt-PT**.com_flickrset4joomla.ini
 - [ ] **pt-PT**.com_flickrset4joomla.sys.ini
@@ -33,7 +33,7 @@ You need to copy these ini files to the language folder you want to translate, f
 - [ ] **en-GB**.com_flickrset4joomla.ini
 - [ ] **en-GB**.com_flickrset4joomla.sys.ini
 
-You need to copy these ini files to the language folder you want to translate, fe: Portuguese (Portugal): JOOMLA_ROOT/components/com_flickrset4joomla/language/**pt-PT**
+You need to copy/rename these ini files to the language folder you want to translate, fe: Portuguese (Portugal): JOOMLA_ROOT/components/com_flickrset4joomla/language/**pt-PT**
 
 - [ ] **pt-PT**.com_flickrset4joomla.ini
 - [ ] **pt-PT**.com_flickrset4joomla.sys.ini
@@ -42,7 +42,7 @@ You need to copy these ini files to the language folder you want to translate, f
 
 - [ ] **en-GB**.pkg_flickrset.sys.ini
 
-You need to copy these ini files to the language folder you want to translate, fe: Portuguese (Portugal): JOOMLA_ROOT/administrator/components/com_flickrset4joomla/language/**pt-PT**
+You need to copy/rename these ini files to the language folder you want to translate, fe: Portuguese (Portugal): JOOMLA_ROOT/administrator/components/com_flickrset4joomla/language/**pt-PT**
 
 - [ ] **pt-PT**.pkg_flickrset.sys.ini
 
