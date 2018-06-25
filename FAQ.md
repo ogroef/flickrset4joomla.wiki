@@ -1,3 +1,4 @@
 ### FAQ ###
 
-No Frequently Asked Questions.
+# How to add new translations.
+
