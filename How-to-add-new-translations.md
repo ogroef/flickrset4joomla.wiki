@@ -66,5 +66,5 @@ Remark: For the supporting language code (fe Portuguese (Portugal) => pt-PT), yo
 
 I hope this answer serves you.
 
-PS: If you have done new translations, I am willing to add your translation into the next release of the plugin.
+PS: If you have done new translations, create a fork and I am willing to add your translation(s) files into the next release of the plugin.
 ***
